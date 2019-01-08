@@ -46,4 +46,8 @@ There are two common used data types in Set, Set and Frozenset. Set is a collect
 Dictionary(Dict) is a collection which is unordered, changeable and indexed. They have keys and values. For more details, please check the following reference links.
 * [w3schools-dict](https://www.w3schools.com/python/python_dictionaries.asp)
 * [code.example-dict](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/dict1.py)
+7. **Iterator**: Iterator is an object implemented the iterator protocol, consisting of the methods __iter__() and __next__(). All values in an iterator object can be traversed. String, Lists, tuples, dictionaries, and sets are all iterable. For more details, please check the following reference links.
+* [w3schools-iterators](https://www.w3schools.com/python/python_iterators.asp)
+* [code.example-iterator](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/iter1.py)
+
 ***
