@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/pA4ZPB3.png)
---prefix message goes here
+Operators can be seen as an basic element for most common programming languages. They perform operations between valuables and values. There are seven types of operator shown above. For more details, please check the following reference links.
 Reference:
 1. [python.org-operator](https://docs.python.org/3/library/stdtypes.html)
 1. [w3schools-operator](https://www.w3schools.com/python/python_operators.asp)
