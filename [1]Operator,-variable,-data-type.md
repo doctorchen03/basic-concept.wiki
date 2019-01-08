@@ -16,7 +16,19 @@ Reference:
 ***
 
 ![](https://i.imgur.com/70rlKsB.png)
---prefix message goes here
+There are many data types in the python language. The most common used data types can be categorized into seven blocks.
+1. Numeric
+
+1. Text
+
+1. Binary Sequence
+
+1. Sequence
+
+1. Set
+
+1. Dict
+
 Reference:
 1. [w3schools-syntax](https://www.w3schools.com/python/python_syntax.asp)
 1. [w3schools-variables](https://www.w3schools.com/python/python_variables.asp)
