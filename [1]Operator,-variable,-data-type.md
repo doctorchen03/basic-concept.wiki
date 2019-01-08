@@ -28,10 +28,15 @@ The only block in Text is Str which can be seen as an array of characters. For m
 * [w3schools-strings](https://www.w3schools.com/python/python_strings.asp)
 3. **Binary Sequence**:
 There are three common data types in binary sequence, bytes, bytearray and memoryview. bytes and bytearray are used for manipulating binary data and memoryview access the memory of the binary objects. For more details, please check the following reference links.
-[docs.python-binary-sequence](https://docs.python.org/3/library/stdtypes.html#binary-sequence-types-bytes-bytearray-memoryview)
-[code.example-binary-sequence](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/binarySequence.py)
+* [docs.python-binary-sequence](https://docs.python.org/3/library/stdtypes.html#binary-sequence-types-bytes-bytearray-memoryview)
+* [code.example-binary-sequence](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/binarySequence.py)
 4. **Sequence**: 
-
+There are three common used data types in Sequence, list, tuple and range. List is a collection which is ordered and changeable. Allows duplicate members. Tuple is a collection which is ordered and unchangeable. Range is a function which returns an immutable sequence of numbers and is commonly used for loopings. For more details, please check the following reference links.
+* [w3schools-lists](https://www.w3schools.com/python/python_lists.asp)
+* [w3schools-tuples](https://www.w3schools.com/python/python_tuples.asp)
+* [docs.python-ranges](https://docs.python.org/3/library/stdtypes.html#ranges)
+* [code.example-list](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/list.py)
+* [code.example-tuple](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/tuple.py)
 5. **Set**: 
 
 6. **Dict**: 
