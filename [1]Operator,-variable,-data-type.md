@@ -17,22 +17,22 @@ Reference:
 
 ![](https://i.imgur.com/70rlKsB.png)
 There are many data types in the python language. The most common used data types can be categorized into seven blocks.
-1. Numeric
+1. **Numeric**:
 There are three common numeric data types, int for integers, float for float numbers and complex for imaginary values. For more details, please check the following reference links.
 * [w3schools-numbers](https://www.w3schools.com/python/python_numbers.asp)
 * [tutorialspoint-numbers](https://www.tutorialspoint.com/python/python_numbers.htm)
 * [xraylarch-complex](https://xraypy.github.io/xraylarch/tutorial/datatypes.html)
-1. Text
+2. **Text**: 
 The only block in Text is Str which can be seen as an array of characters. For more details, please check the following reference links.
 * [tutorialspoint-strings](https://www.tutorialspoint.com/python/python_strings.htm)
 * [w3schools-strings](https://www.w3schools.com/python/python_strings.asp)
-1. Binary Sequence
+3. **Binary Sequence**:
 
-1. Sequence
+4. **Sequence**: 
 
-1. Set
+5. **Set**: 
 
-1. Dict
+6. **Dict**: 
 
 
 
