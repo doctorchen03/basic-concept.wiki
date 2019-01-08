@@ -38,12 +38,12 @@ There are three common used data types in Sequence, list, tuple and range. List 
 * [code.example-list](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/list.py)
 * [code.example-tuple](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/tuple.py)
 5. **Set**: 
-There are two common used data types in Set, Set and Frozenset. Set is a collection which is unordered and unindexed, no duplicates. Frozenset is a function which returns an unchangeable frozenset object.
+There are two common used data types in Set, Set and Frozenset. Set is a collection which is unordered and unindexed, no duplicates. Frozenset is a function which returns an unchangeable frozenset object. For more details, please check the following reference links.
 * [w3schools-sets](https://www.w3schools.com/python/python_sets.asp)
 * [code.example-sets](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/set.py)
 * [code.example-frozensets](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/frozenset.py)
 6. **Dict**: 
-
-
-
+* Dictionary(Dict) is a collection which is unordered, changeable and indexed. They have keys and values. For more details, please check the following reference links.
+* [w3schools-dict](https://www.w3schools.com/python/python_dictionaries.asp)
+* [code.example-dict](https://github.com/doctorchen03/basic-concept/blob/master/%5B1%5D/%5B1%5D/dict1.py)
 ***
