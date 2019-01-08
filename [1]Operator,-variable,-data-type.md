@@ -8,7 +8,7 @@ Reference:
 ***
 
 ![](https://i.imgur.com/UTV2lBU.png)
---prefix message goes here
+In programming language, variable is a name binding a value, string or object. They can be used with operators to perform tasks in an application. For more details, please check the following reference links.
 Reference:
 1. [w3schools-variable](https://www.w3schools.com/python/python_variables.asp)
 1. [tutorialspoint-variable](https://www.tutorialspoint.com/python/python_variable_types.htm)
