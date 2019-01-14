@@ -3,9 +3,15 @@ Object-oriented programming (OOP) can be seem as an programming paradigm which s
 For more details, please check the following links.
 * [OOP-WIKI](https://en.wikipedia.org/wiki/Object-oriented_programming)
 * [https://www.guru99.com/java-oops-concept.html](OOP-guru99)
-1. Class & Instance
+***
+[1] Class & Instance : 
+
 --prefix text goes here.
-2. Function
+***
+[2] Function : 
+
 --prefix text goes here.
-3. Module
+***
+[3] Module : 
+
 --prefix text goes here.
