@@ -7,13 +7,13 @@ For more details, please check the following links.
 [1] Class & Instance : 
 ![](https://i.imgur.com/U4DgOfZ.png)
 There are three blocks in the class attribute, variable, function and built-in attribute. 
-* variable
+[1.1] variable
 
 For variable, the difference between visible and invisible depends on if it can be accessed outside the class. When a class variable defined invisible is invoked outside the class, it threw error exception, while the visible one invoked, the program work.
-* function
+[1.2] function
 
 Class method, define the behaviors of the class instance.
-* built-in attribute
+[1.3] built-in attribute
 
 Pre-defined class method, define the basic primitive attributes of the python class.
 
