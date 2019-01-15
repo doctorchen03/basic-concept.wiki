@@ -6,9 +6,23 @@ For more details, please check the following links.
 ***
 [1] Class & Instance : 
 ![](https://i.imgur.com/U4DgOfZ.png)
---prefix text goes here.
+There are three blocks in the class attribute, variable, function and built-in attribute. 
+* variable
+
+For variable, the difference between visible and invisible depends on if it can be accessed outside the class. When a class variable defined invisible is invoked outside the class, it threw error exception, while the visible one invoked, the program work.
+* function
+
+Class method, define the behaviors of the class instance.
+* built-in attribute
+
+Pre-defined class method, define the basic primitive attributes of the python class.
+
+For more details, please check the following links.
+* [code.example-class](https://github.com/doctorchen03/basic-concept/blob/master/%5B3%5D/%5B3%5D/CLASS.py)
+* [tutorialspoint-class](https://www.tutorialspoint.com/python/python_classes_objects.htm)
 ![](https://i.imgur.com/CUi9QlV.png)
---prefix text goes here.
+
+There are two blocks in class behavior, inherit and instantialize. 
 ***
 [2] Function : 
 
